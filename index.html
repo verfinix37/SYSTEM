@@ -24,6 +24,29 @@ main{padding:30px clamp(18px,3vw,48px) 48px;min-width:0}.top{display:flex;justif
 .mobilebar{display:none}
 @media(max-width:900px){.app{grid-template-columns:1fr}.sidebar{display:none}main{padding:24px 18px 100px}.grid{grid-template-columns:1fr}.stack.right{grid-row:1}.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:10;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:#101318ed;backdrop-filter:blur(18px);border-top:1px solid #343b44;justify-content:space-around}.mobilebar button{border:0;background:transparent;color:#89929e;display:grid;gap:3px;justify-items:center;font-size:10px;min-width:50px}.mobilebar button span{font-size:19px}.mobilebar button.active{color:white}.stats{gap:8px}.stat{padding:12px;gap:8px}.stat .bubble{width:34px;height:34px}.stat b{font-size:21px}.stat small{font-size:11px}.top{align-items:flex-start}.actions .pillbtn{padding:9px 10px}.page-title{font-size:29px}}
 @media(max-width:430px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat{display:block}.stat .bubble{margin-bottom:7px}.folders{grid-template-columns:repeat(2,minmax(0,1fr))}.hello{font-size:28px}.actions{gap:5px}.actions .pillbtn{font-size:11px}}
+
+/* SYSTEM 2.0 — editorial dark / high-contrast surface redesign */
+:root{--bg:#08090c;--panel:#111318;--panel2:#191c23;--line:#292e38;--text:#f7f8fb;--muted:#929aa7;--accent:#f4f5f7;--soft:#252a33;--radius:25px}
+body{background:radial-gradient(ellipse at 76% -14%,#343a46 0,transparent 34%),radial-gradient(ellipse at 0% 90%,#161b23 0,transparent 38%),#08090c;letter-spacing:-.015em}
+.app{max-width:1680px}
+.sidebar{background:linear-gradient(180deg,#101217,#090a0d);border-color:#252a33;padding:28px 17px}
+.brand{padding-bottom:44px}.brand img{width:50px;height:50px;filter:drop-shadow(0 8px 20px #0009)}.brand strong{font-size:14px;letter-spacing:.42em}
+.nav{gap:7px}.nav button{padding:14px 15px;border-radius:17px;font-size:14px;font-weight:560;color:#aeb5c0;transition:.22s ease}.nav button.active{background:linear-gradient(110deg,#343a44,#1a1e25);border-color:#535c69;box-shadow:inset 0 1px #ffffff16,0 8px 25px #0005;color:#fff}.nav button:hover{background:#20252d;color:white}.side-bottom{letter-spacing:.12em;font-size:9px}
+main{padding:28px clamp(17px,3.3vw,52px) 48px}
+.top{margin-bottom:25px;align-items:center}.eyebrow{font-size:10px;letter-spacing:.2em;color:#8993a1}.hello{font-size:clamp(30px,3.5vw,46px);font-weight:720;letter-spacing:-.065em;margin:4px 0}.actions{gap:8px}.iconbtn,.pillbtn{background:linear-gradient(145deg,#242a33,#14171d);border:1px solid #424a56;box-shadow:inset 0 1px #ffffff12;border-radius:16px}.pillbtn{font-size:12px;font-weight:600;padding:11px 14px}.iconbtn{width:44px}
+.stats{gap:11px;margin-bottom:24px}.stat{position:relative;overflow:hidden;padding:16px 17px;border-radius:21px;background:linear-gradient(135deg,#f4f5f7 0%,#dfe3e9 100%);color:#11151b;border:0;box-shadow:0 12px 28px #0004}.stat:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;right:-36px;top:-52px;background:#fff9}.stat .bubble{background:#171b22;color:#fff;width:39px;height:39px;font-size:18px}.stat small{color:#606875;font-size:10px;letter-spacing:.08em;text-transform:uppercase}.stat b{font-size:27px;letter-spacing:-.06em}
+.grid{gap:19px}.stack{gap:18px}.sectionhead{margin:25px 0 13px}.sectionhead h2{font-size:20px;font-weight:680;letter-spacing:-.045em}.card{background:linear-gradient(145deg,#171a20,#101217);border:1px solid #2d333d;border-radius:25px;padding:18px;box-shadow:0 16px 45px #0004,inset 0 1px #ffffff08}
+.secondary{border:1px solid #3d4551;background:linear-gradient(145deg,#282e38,#191d24);border-radius:14px;padding:10px 14px;font-size:12px;font-weight:600}.primary{background:#f1f3f6;color:#11151b;border:0;border-radius:14px;padding:11px 16px;font-size:12px;font-weight:750;box-shadow:0 5px 16px #0003}
+.folders{gap:11px}.folder{position:relative;overflow:hidden;min-height:138px;padding:15px;border-radius:21px;border:1px solid #3a414d;background:linear-gradient(145deg,#303641 0%,#1b1f26 70%);box-shadow:inset 0 1px #ffffff17,0 10px 25px #0003;transition:transform .2s,border-color .2s}.folder:before{content:"";position:absolute;width:92px;height:92px;right:-36px;top:-38px;border-radius:50%;background:#ffffff0b}.folder:hover{transform:translateY(-3px);border-color:#9ba5b4}.folder .ficon{font-size:25px;color:#edf1f6}.folder b{font-size:15px;letter-spacing:-.03em}.folder small{font-size:11px;color:#aab2bf}
+.notegrid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:11px}.notecard{position:relative;overflow:hidden;border:1px solid #e1e4e9;border-radius:20px;background:linear-gradient(145deg,#f7f8fa,#e4e7ec);color:#171a20;padding:16px;min-height:153px;text-align:left;box-shadow:0 10px 24px #0003;transition:.2s}.notecard:before{content:"";position:absolute;width:90px;height:90px;right:-40px;top:-42px;border-radius:50%;background:#fff}.notecard:hover{transform:translateY(-3px);box-shadow:0 16px 28px #0005}.notecard h3{font-size:15px;letter-spacing:-.04em;position:relative}.notecard p{color:#68717e;font-size:12px;line-height:1.5;position:relative}.notecard small{font-size:10px;color:#7b8490;position:relative}
+.row{padding:11px 0;border-color:#2a3039}.rowmain b{font-size:13px}.rowmain small{font-size:10px;color:#8993a0}.check{appearance:none;width:21px;height:21px;border-radius:7px;border:1.5px solid #717b89;background:#1b2028;display:grid;place-items:center}.check:checked{background:#f0f2f5;border-color:#f0f2f5}.check:checked:after{content:"✓";color:#11151b;font-weight:900;font-size:14px}.tiny{border-radius:9px}.tiny:hover{background:#303640;color:#fff}
+.calendar{background:linear-gradient(145deg,#f5f6f8,#e4e7ed);color:#171a20;border:0;padding:18px;box-shadow:0 14px 34px #0004}.calhead h3{font-size:18px;font-weight:750;letter-spacing:-.04em}.calnav button{background:#fff;border:1px solid #d4d9e0;color:#20242b;border-radius:11px}.week span{color:#7d8591;font-size:10px;font-weight:650}.day{color:#242a32;height:36px;font-size:12px;border-radius:12px}.day.muted{color:#b2b8c1}.day.today{outline:1px solid #222a35}.day.selected{background:#171b22;color:white;box-shadow:0 5px 12px #0003}.day.has:after{background:#4a5565}.agenda-title{font-size:13px;border-top:1px solid #d5d9e0;padding-top:14px}.agenda-item{background:#171b22;color:#f5f6f8;border:0;border-radius:14px;padding:11px 13px;margin-top:8px}.agenda-item small{color:#aab2bf;font-size:10px}
+.page-title{font-size:36px;letter-spacing:-.065em;font-weight:750}.page-sub{font-size:13px;color:#929ba8}.toolbar{gap:8px}.filters select,.field input,.field textarea,.field select{background:#0d1015;border:1px solid #353d49;color:#f5f7fa;border-radius:13px;padding:12px}.field label{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:#9ca5b2}.profilebox{background:linear-gradient(110deg,#f4f5f7,#dfe3e9);color:#171a20;border:0}.profilebox p{color:#68717e}.avatar{background:linear-gradient(145deg,#171b22,#4c5665);color:white}
+.modal{background:linear-gradient(145deg,#1c2028,#101318);border:1px solid #4a5360;border-radius:25px}.modalhead h2{letter-spacing:-.04em}.close{background:#303742}.toast{box-shadow:0 10px 30px #0006;font-weight:650}
+.empty{font-size:12px;color:#929ba8}
+@media(max-width:900px){main{padding:22px 15px calc(105px + env(safe-area-inset-bottom))}.top{margin-bottom:22px}.hello{font-size:31px}.mobilebar{left:12px;right:12px;bottom:10px;border:1px solid #414955;border-radius:22px;padding:8px 6px calc(8px + env(safe-area-inset-bottom));background:#181c23ed;box-shadow:0 12px 40px #0009}.mobilebar button{font-size:9px;gap:2px}.mobilebar button span{font-size:20px}.mobilebar button.active{color:#fff}.mobilebar button.active span{background:#eef1f5;color:#12161c;border-radius:10px;padding:3px 11px}.grid{gap:15px}.stack.right{grid-row:1}.stats{gap:8px;margin-bottom:20px}.stat{padding:12px 11px;border-radius:18px}.stat .bubble{width:31px;height:31px;font-size:15px;margin-bottom:7px}.stat b{font-size:23px}.stat small{font-size:9px}.sectionhead{margin:21px 0 11px}.sectionhead h2{font-size:18px}.folders{grid-template-columns:repeat(2,minmax(0,1fr))}.folder{min-height:123px}.notegrid{grid-template-columns:repeat(2,minmax(0,1fr))}.notecard{min-height:148px;padding:13px}.notecard h3{font-size:13px}.card{padding:15px}.calendar{padding:16px}.page-title{font-size:31px}}
+@media(max-width:380px){.actions .pillbtn{padding:9px 8px;font-size:10px}.hello{font-size:28px}.notegrid{gap:8px}.folders{gap:8px}}
+
 </style>
 </head>
 <body>
@@ -94,6 +117,66 @@ function renderBackup(){return `<h1 class="page-title">Backup & Restore</h1><p c
 function render(){let el=document.getElementById('view');el.innerHTML=page==='home'?renderHome():page==='notes'?renderNotes():page==='todo'?renderTodo():page==='calendar'?renderCalendar():page==='profile'?renderProfile():renderBackup();window.scrollTo(0,0)}
 function exportData(){let blob=new Blob([JSON.stringify({app:'SYSTEM',version:1,exportedAt:new Date().toISOString(),data},null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='SYSTEM-backup-'+iso(new Date())+'.json';a.click();URL.revokeObjectURL(a.href);toast('Backup exported')}
 document.getElementById('importFile').addEventListener('change',async e=>{let f=e.target.files[0];if(!f)return;try{let parsed=JSON.parse(await f.text()),incoming=parsed.data||parsed;if(!incoming||!Array.isArray(incoming.folders)||!Array.isArray(incoming.notes)||!Array.isArray(incoming.tasks)||!Array.isArray(incoming.events))throw Error('Invalid backup');if(!confirm('This will replace the data currently stored in SYSTEM. Continue?'))return;data={...blank(),...incoming};save();render();toast('Backup restored')}catch(err){alert('Could not import this file. Please choose a valid SYSTEM JSON backup.')}finally{e.target.value=''}});
+
+// 2.0 interaction layer: searchable notes, visual folder navigation and focused task filters.
+let noteQuery='', taskMode='all';
+function noteCard(n){
+ const f=data.folders.find(x=>x.id===n.folderId);
+ const date=n.updated?new Date(n.updated).toLocaleDateString(undefined,{month:'short',day:'numeric'}):'';
+ return `<button class="notecard" onclick="addNote('','${n.id}')"><h3>▤ &nbsp;${esc(n.title)}</h3><p>${esc(n.body||'No content yet. Tap to add your thoughts.')}</p><small>${esc(f?.name||'Unfiled')}　·　${date}</small></button>`;
+}
+function renderHome(){
+ const pending=data.tasks.filter(t=>!t.done),done=data.tasks.filter(t=>t.done).length;
+ const pct=data.tasks.length?Math.round(done/data.tasks.length*100):0;
+ const today=iso(new Date());
+ const todays=data.tasks.filter(t=>t.date===today&&!t.done);
+ return `<div class="stats">
+ <div class="stat"><div class="bubble">▱</div><div><small>Collections</small><b>${data.folders.length}</b></div></div>
+ <div class="stat"><div class="bubble">✓</div><div><small>Open tasks</small><b>${pending.length}</b></div></div>
+ <div class="stat"><div class="bubble">◷</div><div><small>Completion</small><b>${pct}%</b></div></div></div>
+ <div class="grid"><div>
+ <div class="sectionhead"><h2>Your folders</h2><button class="secondary" onclick="addFolder()">＋ Create</button></div>
+ <div class="folders">${data.folders.slice(0,6).map(f=>`<button class="folder" onclick="currentFolder='${f.id}';navigate('notes')"><span class="ficon">▱</span><span><b>${esc(f.name)}</b><br><small>${data.notes.filter(n=>n.folderId===f.id).length} notes · Open collection ↗</small></span></button>`).join('')}${!data.folders.length?'<div class="empty">Your collections will live here. Create your first folder.</div>':''}</div>
+ <div class="sectionhead"><h2>Recently captured</h2><button class="secondary" onclick="addNote()">＋ Add Note</button></div>
+ <div class="notegrid">${data.notes.slice().sort((a,b)=>(b.updated||0)-(a.updated||0)).slice(0,4).map(noteCard).join('')||'<div class="empty">No notes yet. Start capturing ideas.</div>'}</div>
+ </div><div class="stack right">${calendarMarkup()}
+ <div class="card"><div class="sectionhead" style="margin:0 0 8px"><div><h2>Today's focus</h2><small style="color:var(--muted)">${todays.length} due today · ${pending.length} open overall</small></div><button class="secondary" onclick="navigate('todo')">View all ↗</button></div>${taskRows(pending.slice(0,4))}<div style="height:5px;background:#303640;border-radius:9px;overflow:hidden;margin-top:12px"><div style="height:100%;width:${pct}%;background:#eef1f5;border-radius:9px"></div></div><small style="color:var(--muted);display:block;margin-top:7px">${done} of ${data.tasks.length} tasks completed</small></div>
+ </div></div>`;
+}
+function renderNotes(){
+ const folder=data.folders.find(f=>f.id===currentFolder);
+ const q=noteQuery.toLowerCase();
+ const shown=(currentFolder?data.notes.filter(n=>n.folderId===currentFolder):data.notes).filter(n=>(n.title+' '+n.body).toLowerCase().includes(q));
+ return `<h1 class="page-title">Notes</h1><p class="page-sub">A quiet space to collect ideas, knowledge and everything worth keeping.</p>
+ <div class="toolbar"><button class="primary" onclick="addNote(currentFolder)">＋ New note</button><button class="secondary" onclick="addFolder()">＋ Folder</button>
+ <input aria-label="Search notes" placeholder="⌕  Search your notes" value="${esc(noteQuery)}" oninput="noteQuery=this.value;filterNotesLive()" style="min-width:160px;flex:1;background:#151920;border:1px solid #343c48;color:white;border-radius:14px;padding:10px 13px">
+ </div>
+ <div class="sectionhead"><h2>Collections <span style="color:#7f8996;font-size:12px;font-weight:500">(${data.folders.length})</span></h2>${folder?`<button class="secondary" onclick="currentFolder='';render()">Show all</button>`:''}</div>
+ <div class="folders">${data.folders.map(f=>`<button class="folder" style="${currentFolder===f.id?'border-color:#e8edf4;box-shadow:inset 0 0 0 1px #e8edf455':''}" onclick="currentFolder='${f.id}';render()"><span class="ficon">▱</span><span><b>${esc(f.name)}</b><br><small>${data.notes.filter(n=>n.folderId===f.id).length} notes · Tap to open</small></span></button>`).join('')}${!data.folders.length?'<div class="empty">No folders created yet.</div>':''}</div>
+ ${folder?`<div class="sectionhead"><h2>${esc(folder.name)}</h2><div><button class="tiny" onclick="renameFolder('${folder.id}')">✎ Rename</button><button class="tiny" onclick="del('folder','${folder.id}')">⌫ Delete</button></div></div>`:`<div class="sectionhead"><h2>All notes <span style="color:#7f8996;font-size:12px;font-weight:500">(${shown.length})</span></h2></div>`}
+ <div class="notegrid" id="noteResults">${shown.map(noteCard).join('')||'<div class="empty">No matching notes here. Tap “New note” to create one.</div>'}</div>`;
+}
+function filterNotesLive(){
+ const q=noteQuery.toLowerCase();
+ const shown=(currentFolder?data.notes.filter(n=>n.folderId===currentFolder):data.notes).filter(n=>(n.title+' '+n.body).toLowerCase().includes(q));
+ const target=document.getElementById('noteResults');
+ if(target)target.innerHTML=shown.map(noteCard).join('')||'<div class="empty">No matching notes here. Tap “New note” to create one.</div>';
+}
+function taskRows(items){
+ if(!items.length)return '<div class="empty">All clear. Add a task when something needs your attention.</div>';
+ return `<div class="list">${items.map(t=>`<div class="row"><input class="check" type="checkbox" ${t.done?'checked':''} onchange="toggleTask('${t.id}')"><div class="rowmain"><b style="${t.done?'text-decoration:line-through;opacity:.48':''}">${esc(t.title)}</b><small>${t.date?new Date(t.date+'T00:00:00').toLocaleDateString(undefined,{month:'short',day:'numeric'})+'　·　':''}<span style="color:${t.priority==='High'?'#e5b4b4':'#929ba8'}">${esc(t.priority||'Normal')} priority</span></small></div><button class="tiny" onclick="addTask('${t.id}')">✎</button><button class="tiny" onclick="del('task','${t.id}')">⋯</button></div>`).join('')}</div>`;
+}
+function renderTodo(){
+ const total=data.tasks.length,done=data.tasks.filter(t=>t.done).length,pct=total?Math.round(done/total*100):0;
+ const open=data.tasks.filter(t=>!t.done),today=iso(new Date());
+ let arr=data.tasks.filter(t=>taskMode==='all'||(taskMode==='open'?!t.done:t.done)||(taskMode==='today'&&t.date===today));
+ return `<h1 class="page-title">To-Do</h1><p class="page-sub">Small actions. Clear priorities. Visible progress.</p>
+ <div class="card" style="margin-bottom:15px;background:linear-gradient(115deg,#f1f3f6,#dfe3e9);color:#15191f;border:0">
+ <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><div><small style="color:#66707d;letter-spacing:.12em">YOUR EXECUTION</small><div style="font-size:25px;font-weight:760;letter-spacing:-.06em">${pct}% <span style="font-size:13px;font-weight:550;letter-spacing:0">completed</span></div><small style="color:#69727e">${done} done · ${open.length} remaining</small></div><div style="width:66px;height:66px;border-radius:50%;background:conic-gradient(#171b22 ${pct}%,#c4cad2 0);display:grid;place-items:center"><div style="width:52px;height:52px;border-radius:50%;background:#edf0f4;display:grid;place-items:center;font-size:15px;font-weight:750">${pct}%</div></div></div></div>
+ <div class="toolbar"><button class="primary" onclick="addTask()">＋ Add task</button><div class="filters"><select onchange="taskMode=this.value;render()"><option value="all" ${taskMode==='all'?'selected':''}>All tasks</option><option value="open" ${taskMode==='open'?'selected':''}>Active</option><option value="today" ${taskMode==='today'?'selected':''}>Due today</option><option value="done" ${taskMode==='done'?'selected':''}>Completed</option></select></div></div>
+ <div class="card"><div class="sectionhead" style="margin:0 0 7px"><h2>${taskMode==='today'?'Today':taskMode==='done'?'Completed':taskMode==='open'?'In progress':'Your tasks'}</h2><small style="color:var(--muted)">${arr.length} items</small></div>${taskRows(arr)}</div>`;
+}
+
 updateHeader();render();
 if('serviceWorker' in navigator && location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
 </script>
