@@ -27,3 +27,8 @@ A static, installable Progressive Web App (PWA) for Notes, To-Do, Calendar, Prof
 - No account, server, external library, paid service or cloud database is required.
 - This is local browser storage, not encrypted storage. Anyone with access to the unlocked device/browser profile may be able to access it.
 - A backup file is a portable copy of your data; keep it somewhere safe.
+
+## Version 3.0 visual refresh
+This release replaces the earlier muted all-dark card treatment with a stronger editorial monochrome system: charcoal canvas, bright ivory content cards, black folder tiles, more pronounced typography and higher-contrast controls. The data model and localStorage key remain unchanged.
+
+If the installed PWA still shows an older cached appearance, close SYSTEM, open its GitHub Pages URL in Safari while online, refresh once, then relaunch from the Home Screen. Export a backup before any browser-data cleanup.
